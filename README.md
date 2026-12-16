@@ -131,9 +131,6 @@ An AI-powered scam detection platform that analyzes suspicious messages, emails 
 
 <div align="center">
 
-<a href="https://vibesort-2.onrender.com/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-0EA5E9?style=for-the-badge&logo=render" />
-</a>
 <a href="https://github.com/Bhavi6115/VibeSort">
 <img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github" />
 </a>
