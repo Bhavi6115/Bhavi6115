@@ -49,7 +49,7 @@ class Bhavika:
         ]
 
         self.current_focus = [
-            "Building VeriSync AI",
+            "Building end-to-end AI systems",
             "Improving my MERN stack skills",
             "Exploring AI-powered applications",
             "Learning by building"
@@ -69,7 +69,7 @@ me = Bhavika()
 | ♻️ EcoSort AI | YOLOv8-powered waste detection and segregation |
 | 🤖 ScholarFlow AI | AI-assisted research workflows using LangGraph |
 | 🩻 MediScan | Medical image classification using ResNet50 |
-| 🎧 Study Nook | A retro-inspired productivity and focus space |
+
 
 ---
 
