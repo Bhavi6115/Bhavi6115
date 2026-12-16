@@ -1,25 +1,21 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:312E81,100:0891B2&height=220&section=header&text=BHAVIKA%20VASULE&fontSize=48&fontColor=FFFFFF&fontAlignY=37&desc=BUILDING%20IDEAS%20INTO%20REALITY&descSize=15&descAlignY=57&animation=fadeIn" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:312E81,100:0891B2&height=220&section=header&text=BHAVIKA%20VASULE&fontSize=48&fontColor=FFFFFF&fontAlignY=37&desc=BUILDING%20IDEAS%20INTO%20REALITY&descSize=15&descAlignY=57&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080B16,45:312E81,100:0891B2\&height=220\&section=header\&text=BHAVIKA%20VASULE\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=37\&desc=BUILDING%20IDEAS%20INTO%20REALITY\&descSize=15\&descAlignY=57\&animation=fadeIn)" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=Computer+Engineering+Student+%F0%9F%92%BB;AI%2FML+%2B+Full+Stack+Developer+%F0%9F%A4%96;Turning+curiosity+into+code+%E2%9A%A1;Building+things+that+actually+matter+%F0%9F%9A%80;Learning.+Building.+Breaking.+Improving." alt="Typing SVG" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=Computer+Engineering+Student+%F0%9F%92%BB;AI%2FML+%2B+Full+Stack+Developer+%F0%9F%A4%96;Turning+curiosity+into+code+%E2%9A%A1;Building+things+that+actually+matter+%F0%9F%9A%80;Learning.+Building.+Breaking.+Improving](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2800\&pause=900\&color=67E8F9\&center=true\&vCenter=true\&width=700\&lines=Computer+Engineering+Student+%F0%9F%92%BB;AI%2FML+%2B+Full+Stack+Developer+%F0%9F%A4%96;Turning+curiosity+into+code+%E2%9A%A1;Building+things+that+actually+matter+%F0%9F%9A%80;Learning.+Building.+Breaking.+Improving)." />
 
-<br/>
+\<br/>
 
-<a href="https://github.com/Bhavi6115">
-<img src="https://komarev.com/ghpvc/?username=Bhavi6115&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" />
-</a>
-<a href="https://github.com/Bhavi6115?tab=followers">
-<img src="https://img.shields.io/github/followers/Bhavi6115?label=FOLLOWERS&style=for-the-badge&color=0891B2" />
-</a>
+\<img src="[https://komarev.com/ghpvc/?username=Bhavi6115&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge](https://komarev.com/ghpvc/?username=Bhavi6115\&label=PROFILE%20VIEWS\&color=7C3AED\&style=for-the-badge)" />
+\<img src="[https://img.shields.io/github/followers/Bhavi6115?label=FOLLOWERS&style=for-the-badge&color=0891B2](https://img.shields.io/github/followers/Bhavi6115?label=FOLLOWERS\&style=for-the-badge\&color=0891B2)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-080B16?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Bhavi6115)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-080B16?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/bhavika-vasule-389852325)
-[![Email](https://img.shields.io/badge/Email-080B16?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:bhavikavasule@gmail.com)
 
-</div>
+\
+
+
+\</div>
 
 ---
 
@@ -29,7 +25,7 @@ Hey there! I'm **Bhavika Vasule**, a Computer Engineering student at Thakur Coll
 
 I'm passionate about building intelligent applications, exploring emerging technologies, and turning ideas into practical products.
 
-I'm on a journey through the world of **Artificial Intelligence, Machine Learning, Full-Stack Development and Agentic AI**.
+I'm on a journey through **Artificial Intelligence, Machine Learning, Full-Stack Development and Agentic AI**.
 
 I don't just want to write code. I want to build things people can actually use.
 
@@ -63,13 +59,12 @@ me = Bhavika()
 
 ## ⚡ Currently in my workspace
 
-| Project | What I'm building |
-|:---|:---|
-| 🧠 VeriSync AI | AI-powered stale-answer detection and source intelligence |
-| ♻️ EcoSort AI | YOLOv8-powered waste detection and segregation |
-| 🤖 ScholarFlow AI | AI-assisted research workflows using LangGraph |
-| 🩻 MediScan | Medical image classification using ResNet50 |
-
+| Project           | What I'm building                                                             |
+| :---------------- | :---------------------------------------------------------------------------- |
+| 🧠 VeriSync AI    | AI-powered stale-answer detection and source intelligence                     |
+| ♻️ EcoSort AI     | YOLOv8-powered waste detection and segregation                                |
+| 🛡️ ScamShield AI | AI-powered scam and phishing detection with risk scoring                      |
+| 🏙️ CivicGuard AI | AI-powered community issue reporting with image analysis and interactive maps |
 
 ---
 
@@ -86,8 +81,8 @@ An AI-powered stale-answer detection system that checks whether information gene
 - Provides source intelligence and verification reports.
 - Includes historical verification and comparison features.
 
-[![Live Project](https://img.shields.io/badge/EXPLORE%20LIVE-7C3AED?style=for-the-badge)](https://verisync-ai-coza.vercel.app/)
-[![Repository](https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github)](https://github.com/Bhavi6115/VeriSyncAI)
+\
+
 
 ### 02. ♻️ EcoSort AI — Making Waste Segregation Smarter
 
@@ -100,47 +95,61 @@ An intelligent waste detection and classification project designed to support be
 - Focuses on reducing false detections involving humans and everyday clothing.
 - Inspired by SDG 11 and SDG 12.
 
-### 03. 🤖 ScholarFlow AI — Research, Reimagined
 
-An AI-assisted research workflow project exploring structured agent-based execution.
 
-**Tech:** Python · LangGraph · Gemini
+### 03. 🛡️ ScamShield AI — Detect. Analyze. Protect.
 
-- Explores multi-step research workflows.
-- Uses agent-based task orchestration.
-- Experiments with structured outputs and evaluation.
+An AI-powered scam detection platform that analyzes suspicious SMS messages, emails and text for fraudulent patterns, then explains the signals behind its risk assessment.
 
-### 04. 🩻 MediScan — Medical Image Classification
+**Tech:** React · Tailwind CSS · Three.js · Flask · Python · Recharts
 
-A 15-day internship project developed during my CodeAnova internship.
+- Produces a scam-risk score and classifies messages as scam or safe.
+- Highlights indicators such as urgency, authority, greed and suspicious links.
+- Includes scan history and analytics to review detection patterns.
+- Provides a responsive interface with an interactive 3D visual experience.
 
-**Tech:** Python · TensorFlow · Keras · ResNet50
+\
 
-- Explores transfer learning.
-- Uses a fine-tuned ResNet50 model for image classification.
-- Includes trained model weights and an inference workflow.
+
+### 04. 🏙️ CivicGuard AI — Smarter Community Issue Reporting
+
+A full-stack civic issue reporting application that helps communities report and track public infrastructure problems such as potholes, broken streetlights, garbage dumping and water leaks.
+
+**Tech:** React · TypeScript · Vite · Tailwind CSS · Node.js · Express · Gemini AI · Google Maps · Firebase
+
+- Analyzes uploaded issue images to suggest a category, severity and description.
+- Displays reported issues on an interactive map with severity-based markers.
+- Tracks reports through statuses from reported to resolved.
+- Supports location search and responsive dark/light interfaces.
+
+\
+
 
 ---
 
 ## 🛠️ Tech Arsenal
 
-<div align="center">
+\<div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark" />
+
+\<img src="[https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark](https://skillicons.dev/icons?i=python,java,js,ts,html,css\&theme=dark)" />
 
 ### Frontend Development
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
+
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind\&theme=dark)" />
 
 ### Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,sqlite&theme=dark" />
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,sqlite&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,sqlite\&theme=dark)" />
 
 ### AI / ML & Developer Tools
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,git,github,vscode,postman&theme=dark" />
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=pytorch,tensorflow,git,github,vscode,postman\&theme=dark)" />
 
-**Also exploring:** YOLOv8 · LangGraph · Gemini · Tavily · Bifrost · REST APIs · Agentic AI.
+\</div>
+
+**Also exploring:** YOLOv8 · Gemini · Tavily · Bifrost · REST APIs · Agentic AI.
 
 ---
 
@@ -150,7 +159,7 @@ A 15-day internship project developed during my CodeAnova internship.
 - 🥇 9.81 CGPA in first-year engineering.
 - ⚡ Participated in the Geek Room Global AI Hackathon 2026 with VeriSync AI.
 - 🌱 Developing EcoSort AI for Avishkar 2026.
-- 🤖 Exploring agentic AI through ScholarFlow AI.
+- 🛡️ Building AI-powered solutions for digital safety and smarter communities.
 - 💻 Building projects and learning through hands-on development.
 - 🚀 Creating and deploying applications using modern development tools.
 
@@ -158,37 +167,35 @@ A 15-day internship project developed during my CodeAnova internship.
 
 ## 📊 GitHub Analytics
 
-<div align="center">
+\<div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Bhavi6115&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=67E8F9&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github" />
+\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Bhavi6115&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=67E8F9&icon_color=A78BFA&text_color=E2E8F0&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Bhavi6115\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080B16\&title_color=67E8F9\&icon_color=A78BFA\&text_color=E2E8F0\&rank_icon=github)" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavi6115&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=67E8F9&text_color=E2E8F0" />
+\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavi6115&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=67E8F9&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhavi6115\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080B16\&title_color=67E8F9\&text_color=E2E8F0)" />
 
-<br/>
+\<br/>
 
-<img src="https://streak-stats.demolab.com?user=Bhavi6115&theme=tokyonight&hide_border=true&background=080B16&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9" width="70%" />
+\<img src="[https://streak-stats.demolab.com?user=Bhavi6115&theme=tokyonight&hide_border=true&background=080B16&ring=A78BFA&fire=67E8F9&currStreakLabel=67E8F9](https://streak-stats.demolab.com?user=Bhavi6115\&theme=tokyonight\&hide_border=true\&background=080B16\&ring=A78BFA\&fire=67E8F9\&currStreakLabel=67E8F9)" width="70%" />
 
-</div>
+\</div>
 
+## 🏆 GitHub Trophies
 
-<div align="center">
+\<div align="center">
 
-<h2>🐍 My Contribution Journey</h2>
+\<img src="[https://github-profile-trophy.vercel.app/?username=Bhavi6115&theme=discord&no-frame=true&no-bg=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=Bhavi6115\&theme=discord\&no-frame=true\&no-bg=true\&row=1\&column=6)" width="100%" />
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake-dark.svg">
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake.svg">
-  <img
-    alt="GitHub Contribution Snake"
-    src="https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake.svg">
-</picture>
+\</div>
 
-</div>
+## 🐍 My Contribution Journey
 
+\<div align="center">
+
+\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake.svg)">   \<img alt="GitHub Contribution Snake" src="[https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake.svg)" width="100%"> \</picture>
+
+\</div>
+
+---
 
 ## 🌌 Beyond the Code
 
@@ -214,22 +221,18 @@ Have an interesting idea, an exciting project, a hackathon opportunity, or just 
 
 I'd love to connect!
 
-<div align="center">
+\<div align="center">
 
-<a href="https://linkedin.com/in/bhavika-vasule-389852325">
-<img src="https://img.shields.io/badge/LET'S%20CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+\<a href="[https://linkedin.com/in/bhavika-vasule-389852325](https://linkedin.com/in/bhavika-vasule-389852325)"> \<img src="[https://img.shields.io/badge/LET](https://img.shields.io/badge/LET)'S%20CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> \</a>
 
-<a href="mailto:bhavikavasule@gmail.com">
-<img src="https://img.shields.io/badge/SEND%20ME%20AN%20EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+\<a href="mailto\:bhavikavasule\@gmail.com"> \<img src="[https://img.shields.io/badge/SEND%20ME%20AN%20EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/SEND%20ME%20AN%20EMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-<br/><br/>
+\<br/>\<br/>
 
 ### ✨ "The future belongs to those who build it."
 
 **Thanks for visiting my little corner of GitHub! 💜**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:080B16&height=120&section=footer" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:080B16&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,50:312E81,100:080B16\&height=120\&section=footer)" width="100%" />
 
-</div>
+\</div>
