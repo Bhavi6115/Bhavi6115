@@ -23,62 +23,67 @@ me = {
 
 ## 🚀 Things I’ve been building
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01 · 🧠 VeriSync AI
+> **Is that AI answer still true?**
 
-### 🧠 VeriSync AI
-**Is that AI answer still true?**
+Stale-answer detection that checks whether AI-generated information is still accurate and backed by fresh sources.
 
-Extracts claims, checks freshness against sources and produces verification reports, with historical comparison.
+- Extracts claims and evaluates how fresh they are
+- Finds supporting evidence and flags potentially outdated claims
+- Gives source intelligence and verification reports
+- Compares against historical verifications
 
-`Next.js` `React` `FastAPI` `SQLite` `Tavily` `Bifrost`
+**Stack:** `Next.js` `React` `FastAPI` `Python` `SQLite` `Tavily` `Bifrost`
 
-[Live demo ↗](https://verisync-ai-coza.vercel.app/) · [Code](https://github.com/Bhavi6115/VeriSyncAI)
+<a href="https://verisync-ai-coza.vercel.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge" alt="LIVE DEMO" /></a> <a href="https://github.com/Bhavi6115/VeriSyncAI"><img src="https://img.shields.io/badge/SOURCE%20CODE-155E75?style=for-the-badge&logo=github&logoColor=white" alt="SOURCE CODE" /></a>
 
-</td>
-<td width="50%" valign="top">
+---
 
-### ♻️ EcoSort AI
-**Waste segregation that sees.**
+### 02 · ♻️ EcoSort AI
+> **Waste segregation that sees.**
 
-Detects and classifies waste, with a focus on reducing false detections on people and clothing. Inspired by SDG 11 & 12.
+Waste detection and classification for better segregation. 🏅 Avishkar 2026, where I led a team of 3.
 
-🏅 **Avishkar 2026:** led a team of 3
+- Detects different waste objects
+- Sorts detections into segregation categories
+- Works to reduce false detections on people and clothing
+- Inspired by SDG 11 and SDG 12
 
-`Python` `YOLOv8` `PyTorch` `OpenCV`
+**Stack:** `Python` `YOLOv8` `PyTorch` `OpenCV`
 
-[Code](https://github.com/Bhavi6115/EcoSort-AI)
+<a href="https://github.com/Bhavi6115/EcoSort-AI"><img src="https://img.shields.io/badge/SOURCE%20CODE-155E75?style=for-the-badge&logo=github&logoColor=white" alt="SOURCE CODE" /></a>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+---
 
-### 🛡️ ScamShield AI
-**Spot the scam, know why.**
+### 03 · 🛡️ ScamShield AI
+> **Detect. Analyze. Protect.**
 
-Scores suspicious emails and SMS, flags urgency, authority, greed and risky links, and keeps scan analytics.
+Analyzes suspicious messages, emails and SMS, then explains the signals behind its verdict.
 
-`React` `Tailwind` `Three.js` `Flask` `Recharts`
+- Produces a scam-risk score and a scam or safe label
+- Highlights urgency, authority, greed and suspicious links
+- Keeps scan history and analytics
+- Responsive interface with interactive 3D visuals
 
-[Code](https://github.com/Bhavi6115/VibeSort)
+**Stack:** `React` `Tailwind CSS` `Three.js` `Flask` `Python` `Recharts`
 
-</td>
-<td width="50%" valign="top">
+<a href="https://github.com/Bhavi6115/VibeSort"><img src="https://img.shields.io/badge/SOURCE%20CODE-155E75?style=for-the-badge&logo=github&logoColor=white" alt="SOURCE CODE" /></a>
 
-### 🏙️ CivicGuard AI
-**Report it. Map it. Track it.**
+---
 
-Suggests category and severity from an issue photo, pins it on a map and tracks it to resolution.
+### 04 · 🏙️ CivicGuard AI
+> **Report it. Map it. Track it.**
 
-`React` `TypeScript` `Express` `Gemini` `Maps` `Firebase`
+Helps communities report potholes, broken streetlights, garbage dumping and water leaks.
 
-[Live demo ↗](https://community-issue-reporter-945410092786.asia-southeast1.run.app/) · [Code](https://github.com/Bhavi6115/Civic-Guard-AI)
+- Suggests category, severity and description from a photo
+- Shows issues on an interactive map with location search
+- Tracks each report from submission to resolution
+- Dark and light interfaces
 
-</td>
-</tr>
-</table>
+**Stack:** `React` `TypeScript` `Vite` `Tailwind CSS` `Node.js` `Express` `Gemini AI` `Google Maps` `Firebase`
+
+<a href="https://community-issue-reporter-945410092786.asia-southeast1.run.app/"><img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge" alt="LIVE DEMO" /></a> <a href="https://github.com/Bhavi6115/Civic-Guard-AI"><img src="https://img.shields.io/badge/SOURCE%20CODE-155E75?style=for-the-badge&logo=github&logoColor=white" alt="SOURCE CODE" /></a>
 
 ## 🛠️ Tech arsenal
 
@@ -106,6 +111,18 @@ Suggests category and severity from an issue photo, pins it on a map and tracks 
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/Bhavi6115/Bhavi6115/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-**Got a hackathon, an idea or a project? [Let’s talk](mailto:bhavikavasule@gmail.com) 💜**
+</div>
+
+<div align="center">
+
+## ⚡ Plot twist: you scrolled this far
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2000&pause=700&color=22D3EE&center=true&vCenter=true&width=650&lines=%3E+new+visitor+detected...;%3E+got+a+wild+idea%3F;%3E+need+a+hackathon+teammate%3F;%3E+let's+build+something+unreasonable+%F0%9F%9A%80" alt="Let's build something" />
+
+<a href="https://linkedin.com/in/bhavika-vasule-389852325"><img src="https://img.shields.io/badge/SUMMON%20ME%20ON%20LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="SUMMON ME ON LINKEDIN" /></a> <a href="mailto:bhavikavasule@gmail.com"><img src="https://img.shields.io/badge/DROP%20AN%20IDEA-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="DROP AN IDEA" /></a>
+
+**`git commit -m "met someone cool"`** 💜
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:155E75,50:312E81,100:151A30&height=140&section=footer" width="100%" alt="" />
 
 </div>
