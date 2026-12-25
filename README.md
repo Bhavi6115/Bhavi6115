@@ -92,7 +92,6 @@ A scam-detection platform that analyzes suspicious messages, emails, and SMS to 
 
 **Stack:** `React` `Tailwind CSS` `Three.js` `Flask` `Python` `Recharts`
 
-<a href="https://vibesort-2.onrender.com/"><img src="https://img.shields.io/badge/LIVE%20DEMO-7C3AED?style=for-the-badge" alt="Live demo" /></a>
 <a href="https://github.com/Bhavi6115/VibeSort"><img src="https://img.shields.io/badge/SOURCE%20CODE-155E75?style=for-the-badge&logo=github&logoColor=white" alt="Source code" /></a>
 
 <sub>The GitHub repository is currently named <code>VibeSort</code>; its README identifies the application as ScamShield AI.</sub>
